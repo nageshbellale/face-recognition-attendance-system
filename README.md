@@ -12,7 +12,7 @@
 
 *A cutting-edge attendance management system powered by AI facial recognition technology*
 
-**Created by [Nagesh V B]()**
+**Created by [Nagesh V B](https://github.com/nageshbellale/face-recognition-attendance-system)**
 
 [🎯 Features](#-features) •
 [🚀 Quick Start](#-quick-start) •

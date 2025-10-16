@@ -2,7 +2,7 @@
 
 # =============================================================================
 # Face Recognition Attendance System - Stop Script
-# Created by Aayush Vaghela (https://github.com/AAYUSH412)
+# Created by Nagesh V B (https://github.com/nageshbellale/face-recognition-attendance-system)
 # =============================================================================
 
 set -e  # Exit on any error

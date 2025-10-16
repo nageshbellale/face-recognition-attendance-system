@@ -1,7 +1,7 @@
 # 🚀 Development Guide
 
 ## Face Recognition Attendance System
-*Created by [Nagesh V B]( )*
+*Created by [Nagesh V B](https://github.com/nageshbellale/face-recognition-attendance-system)*
 
 ---
 
